@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-deep: #050A14;
+  --color-navy-surface: #0B1426;
+  --color-navy-elevated: #101D35;
+  --color-navy-abyss: #03070E;
+  --color-pearl: #F2F4F8;
+  --color-slate-muted: #9CA9BE;
+  --color-copper: #DF8448;
+  --color-copper-hover: #EA8E54;
+  --color-champagne: #D4C5A9;
+}
+
+:root {
+  --bg-navy: #050A14;
+  --bg-navy-surface: #0B1426;
+  --bg-navy-elevated: #101D35;
+  --bg-abyss: #03070E;
+  --ink-pearl: #F2F4F8;
+  --ink-slate: #9CA9BE;
+  --ink-dim: #6C7A91;
+  --rule-navy: rgba(218, 228, 245, 0.12);
+
+  --accent-copper: #DF8448;
+  --accent-copper-hover: #EA8E54;
+  --accent-copper-bright: #F5AE7C;
+  --accent-copper-deep: #B65D27;
+  --accent-copper-soft: rgba(223, 132, 72, 0.14);
+  --accent-champagne: #D4C5A9;
+  --status-verified: #4ADE80;
+}
+
+html {
+  background-color: var(--bg-navy);
+  color: var(--ink-pearl);
+  overflow-x: clip;
+  scroll-behavior: auto;
+  -webkit-tap-highlight-color: rgba(223, 132, 72, 0.18);
+}
+
+body {
+  background-color: var(--bg-navy);
+  color: var(--ink-pearl);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
+
+::selection {
+  background-color: #DF8448;
+  color: #050A14;
+}
+
+.text-copper-gradient {
+  background-image: linear-gradient(to bottom, #F5AE7C, #DF8448, #B65D27);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle dark architectural survey grid */
+.bg-mineral-grid {
+  background-image:
+    linear-gradient(to right, rgba(218, 228, 245, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(218, 228, 245, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-obsidian-grid {
+  background-image:
+    linear-gradient(to right, rgba(218, 228, 245, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(218, 228, 245, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Precision surveyor L-shaped optical corner brackets */
+.frame-brackets-dark {
+  background-image:
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5)),
+    linear-gradient(rgba(212, 197, 169, 0.5), rgba(212, 197, 169, 0.5));
+  background-position:
+    left top, left top,
+    right top, right top,
+    left bottom, left bottom,
+    right bottom, right bottom;
+  background-size:
+    16px 1px, 1px 16px,
+    16px 1px, 1px 16px,
+    16px 1px, 1px 16px,
+    16px 1px, 1px 16px;
+  background-repeat: no-repeat;
+}
+
+/* Scrollbar refinement */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050A14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1D2C47;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #DF8448;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .print-clean {
+    border-color: #d1d5db !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}
