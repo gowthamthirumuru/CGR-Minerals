@@ -30,10 +30,10 @@ export const SITE_METADATA: Metadata = {
       "10 Lakh MT+ captive natural Sericite reserves in AP & TG, India. Certified by GSI, LUCID (NABL), and NRDCS.",
     images: [
       {
-        url: "/images/hero-poster.webp",
-        width: 1920,
-        height: 1080,
-        alt: "CGR Minerals — Captive Industrial Sericite Reserves",
+        url: "/images/headers/about-header.webp",
+        width: 1672,
+        height: 941,
+        alt: "CGR Minerals — Captive Twilight Sericite Quarry Reserves in AP & TG",
       },
     ],
   },
@@ -42,6 +42,6 @@ export const SITE_METADATA: Metadata = {
     title: `${COMPANY.name} | Industrial Sericite Mines & Bulk Supply`,
     description:
       "Direct mine-to-industry natural Sericite reserves in Andhra Pradesh & Telangana, India.",
-    images: ["/images/hero-poster.webp"],
+    images: ["/images/headers/about-header.webp"],
   },
 };

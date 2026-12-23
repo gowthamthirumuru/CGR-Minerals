@@ -29,7 +29,7 @@ export const HERO_SCENES: HeroScene[] = [
       },
       {
         name: "Captive Pit",
-        imageSrc: "/images/mine-quarry.webp",
+        imageSrc: "/images/twilight-quarry-face.webp",
         alt: "Captive Quarry Pit",
       },
     ],
@@ -243,7 +243,7 @@ export const HERO_SCENES: HeroScene[] = [
     mineralBadges: [
       {
         name: "Captive Mines",
-        imageSrc: "/images/mine-quarry.webp",
+        imageSrc: "/images/twilight-quarry-face.webp",
         alt: "Captive Quarry",
       },
       {
@@ -253,7 +253,7 @@ export const HERO_SCENES: HeroScene[] = [
       },
       {
         name: "Global Logistics",
-        imageSrc: "/images/logistics-dispatch.webp",
+        imageSrc: "/images/twilight-dispatch-hub.webp",
         alt: "Bulk Logistics Dispatch",
       },
     ],

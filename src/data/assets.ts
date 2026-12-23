@@ -35,7 +35,7 @@ export const ASSET_MANIFEST = {
     alt: "Sunlit travertine and marble mineral beauty formulations crafted with natural silky Sericite",
   },
   quarry: {
-    src: "/images/mine-quarry.webp",
+    src: "/images/twilight-quarry-face.webp",
     alt: "CGR Minerals captive Sericite mine quarry in AP & TG, India",
     placeholderLabel: "Captive Sericite Mine / Quarry Site Photo (16:10)",
   },
@@ -45,17 +45,17 @@ export const ASSET_MANIFEST = {
     placeholderLabel: "Mine Stockyard & Screening Plant Photo (16:9)",
   },
   logisticsDispatch: {
-    src: "/images/logistics-dispatch.webp",
+    src: "/images/twilight-dispatch-hub.webp",
     alt: "CGR Minerals bulk loading and FIBC jumbo bag dispatch bay",
     placeholderLabel: "Bulk Loading & FIBC Dispatch Yard Photo (16:10)",
   },
   headers: {
     about: "/images/headers/about-header.webp",
     products: "/images/headers/products-header.webp",
-    industries: "/images/industries/ceramics-tiles.webp",
+    industries: "/images/hero-poster.webp",
     qualityLab: "/images/headers/lab-header.webp",
     gallery: "/gallery/images/bnr-007-dressed-mine-blocks.webp",
-    contact: "/images/logistics-dispatch.webp",
+    contact: "/images/twilight-dispatch-hub.webp",
   },
   grades: {
     "50mm-lumps": "/gallery/images/bnr-004-50mm-quarry-lumps.webp",

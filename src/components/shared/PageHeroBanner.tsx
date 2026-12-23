@@ -56,15 +56,15 @@ export function PageHeroBanner({
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-55"
+            className="object-cover object-center opacity-85 brightness-[1.08] contrast-[1.04]"
           />
         </motion.div>
 
-        <div className="absolute inset-0 bg-gradient-to-b from-[#050A14]/75 via-[#050A14]/45 to-[#050A14]/90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#050A14]/60 via-transparent to-[#050A14]/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#050A14]/45 via-[#050A14]/20 to-[#050A14]/82" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_62%_56%_at_50%_54%,rgba(5,10,20,0.42),transparent_80%)]" />
       </div>
 
-      <div className="relative mx-auto max-w-[1440px] px-5 text-center md:px-10">
+      <div className="relative mx-auto max-w-[1440px] px-5 text-center drop-shadow-[0_4px_22px_rgba(3,7,14,0.85)] md:px-10">
         <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#DF8448] sm:text-[11px] sm:tracking-[0.22em]">
           {eyebrow}
         </span>

@@ -22,7 +22,7 @@ export default function IndustriesPage() {
         title="Supplying Sericite for"
         accentTitle="Industry"
         imageSrc={ASSET_MANIFEST.headers.industries}
-        imageAlt="Industrial manufacturing facilities supplied with natural Sericite by CGR Minerals"
+        imageAlt="Automated industrial coating and manufacturing application using precision mineral filler"
       />
 
       {/* Simple 2x4 Mobile / 4x2 Desktop Industries Grid Matching Products Page */}
